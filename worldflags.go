@@ -50,6 +50,7 @@ var Countries = []string{
 //go:embed assets/flags/*.svg
 var staticFS embed.FS
 
+// GetFlag returns the country's national flag
 func GetFlag(name string) (*fs.File, error) {
 	flag := fmt.Sprintf("assets/flags/%s.svg", name)
 
