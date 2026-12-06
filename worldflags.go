@@ -20,6 +20,9 @@ var Countries = []string{
 	"Austria",
 	"Azerbaijan",
 	"Taliban",
+	"Bahamas",
+	"Bahrain",
+	"Bangladesh",
 }
 
 //go:embed assets/flags/*.svg
