@@ -26,6 +26,18 @@ var Countries = []string{
 	"Barbados",
 	"Belarus",
 	"Belgium",
+	"Belize",
+	"Belize",
+	"Benin",
+	"Bhutan",
+	"Bolivia",
+	"Bosnia_and_Herzegovina",
+	"Botswana",
+	"Brazil",
+	"Brunei",
+	"Bulgaria",
+	"Burkina_Faso",
+	"Burundi",
 }
 
 //go:embed assets/flags/*.svg
