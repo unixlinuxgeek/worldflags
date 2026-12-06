@@ -23,6 +23,9 @@ var Countries = []string{
 	"Bahamas",
 	"Bahrain",
 	"Bangladesh",
+	"Barbados",
+	"Belarus",
+	"Belgium",
 }
 
 //go:embed assets/flags/*.svg
