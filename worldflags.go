@@ -38,6 +38,13 @@ var Countries = []string{
 	"Bulgaria",
 	"Burkina_Faso",
 	"Burundi",
+	"Hungary",
+	"Timor",
+	"United_Kingdom",
+	"Vanuatu",
+	"Vatican_City",
+	"Venezuela",
+	"Vietnam",
 }
 
 //go:embed assets/flags/*.svg
